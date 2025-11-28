@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>턴제 RPG</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🏹 간단한 턴제 RPG</h1>
+  <div class="center">
+    <div class="char" id="enemy-card">
+      <h2>적</h2>
+      <div>HP: <strong id="enemy-hp-text">100 / 100</strong></div>
+      <div class="hpbar"><div class="hpfill" id="enemy-hp-bar"></div></div>
+    </div>
+    <div class="log">
+      <div class="small">전투 로그</div>
+      <div id="log"></div>
+    </div>
+    <div class="char" id="player-card">
+      <h2>플레이어</h2>
+      <div>HP: <strong id="player-hp-text">100 / 100</strong></div>
+      <div class="hpbar"><div class="hpfill" id="player-hp-bar"></div></div>
+    </div>
+    <div class="actions">
+      <button id="attack-btn">공격</button>
+      <button id="skill-btn">스킬</button>
+      <button id="potion-btn">포션</button>
+      <button id="reset-btn">리셋</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
